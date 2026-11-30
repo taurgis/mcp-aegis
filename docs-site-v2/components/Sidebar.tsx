@@ -81,6 +81,20 @@ const Sidebar: React.FC = () => {
             <span>GitHub</span>
           </a>
         </div>
+        <div className="mt-3 flex justify-center">
+          <a
+            href="https://buymeacoffee.com/taurgis"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buy me a coffee"
+          >
+            <img
+              src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png"
+              alt="Buy me a coffee"
+              className="h-8 w-auto rounded-lg sm:h-10"
+            />
+          </a>
+        </div>
       </div>
     </div>
   );
